@@ -1,36 +1,33 @@
 # Tic Tac Toe Game
 
-A simple Tic Tac Toe game built with HTML, CSS, and JavaScript.
+A responsive Tic Tac Toe game built with HTML, CSS, and JavaScript.
 
 ## Features
 
 - Two-player Tic Tac Toe gameplay
-- Winner and draw detection
+- Winner detection
+- Draw detection
 - Reset and New Game buttons
 - Light and dark theme toggle
-- Responsive layout for desktop and mobile
+- Mobile-friendly layout
 
 ## Project Structure
 
 ```text
 .
-├── assets
-│   ├── css
-│   │   └── style.css
-│   └── js
-│       └── script.js
-├── extras
-│   ├── app.js
-│   ├── atyle.css
-│   ├── mi.html
-│   └── my.js
-├── index.html
-└── README.md
+|-- assets
+|   |-- css
+|   |   `-- style.css
+|   `-- js
+|       `-- script.js
+|-- .gitignore
+|-- index.html
+`-- README.md
 ```
 
 ## How to Run
 
-Open `index.html` in your browser.
+Open `index.html` in any browser.
 
 ## Tech Stack
 
@@ -38,15 +35,19 @@ Open `index.html` in your browser.
 - CSS
 - JavaScript
 
-## GitHub Upload Commands
+## GitHub Upload Steps
+
+Create a new repository on GitHub, then run:
 
 ```bash
-git init
 git add .
-git commit -m "Add Tic Tac Toe game project"
-git branch -M main
+git commit -m "Clean project files and update README"
 git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY-NAME.git
 git push -u origin main
 ```
 
-Replace `YOUR-USERNAME` and `YOUR-REPOSITORY-NAME` with your GitHub username and repository name.
+If the remote is already added, use only:
+
+```bash
+git push -u origin main
+```
