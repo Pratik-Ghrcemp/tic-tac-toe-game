@@ -1,15 +1,16 @@
 # Tic Tac Toe Game
 
-A responsive Tic Tac Toe game built with HTML, CSS, and JavaScript.
+A clean and responsive Tic Tac Toe game created with HTML, CSS, and JavaScript. The game supports two players, tracks turns, detects winning combinations, handles draw matches, and includes a light/dark theme toggle.
 
 ## Features
 
-- Two-player Tic Tac Toe gameplay
+- Two-player gameplay
+- Turn indicator for the active player
 - Winner detection
-- Draw detection
-- Reset and New Game buttons
+- Draw match detection
+- Reset and New Game options
 - Light and dark theme toggle
-- Mobile-friendly layout
+- Responsive design for mobile and desktop screens
 
 ## Project Structure
 
@@ -27,27 +28,10 @@ A responsive Tic Tac Toe game built with HTML, CSS, and JavaScript.
 
 ## How to Run
 
-Open `index.html` in any browser.
+Open `index.html` in a web browser.
 
-## Tech Stack
+## Technologies Used
 
-- HTML
-- CSS
+- HTML5
+- CSS3
 - JavaScript
-
-## GitHub Upload Steps
-
-Create a new repository on GitHub, then run:
-
-```bash
-git add .
-git commit -m "Clean project files and update README"
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY-NAME.git
-git push -u origin main
-```
-
-If the remote is already added, use only:
-
-```bash
-git push -u origin main
-```
