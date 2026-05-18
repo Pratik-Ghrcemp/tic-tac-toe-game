@@ -37,22 +37,22 @@ body {
 
 main {
   min-height: 100vh;
-  padding: 1rem;
+  padding: 1.5rem 1rem 2rem;
+  position: relative;
 }
 
 .app-header {
-  width: min(92vw, 760px);
+  width: min(92vw, 620px);
   margin: 0 auto;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
+  display: block;
 }
 
 h1 {
   color: var(--text);
-  font-size: clamp(2.3rem, 7vw, 4rem);
+  font-size: clamp(2.4rem, 5vw, 4.2rem);
+  line-height: 1;
   text-decoration: underline;
+  text-align: center;
 }
 
 #status {
@@ -63,29 +63,29 @@ h1 {
 }
 
 .container {
-  height: 70vh;
+  height: 66vh;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
 .game {
-  width: min(60vh, 90vw);
-  height: min(60vh, 90vw);
+  width: min(54vh, 82vw, 440px);
+  height: min(54vh, 82vw, 440px);
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   align-items: center;
-  gap: 1.5vh;
+  gap: 1.2rem;
 }
 
 .box {
-  width: 18vmin;
-  height: 18vmin;
+  width: calc((100% - 2.4rem) / 3);
+  height: calc((100% - 2.4rem) / 3);
   min-width: 70px;
   min-height: 70px;
-  max-width: 145px;
-  max-height: 145px;
+  max-width: 132px;
+  max-height: 132px;
   border-radius: 1rem;
   border: none;
   box-shadow: 0 0 1rem var(--shadow);
@@ -151,6 +151,9 @@ h1 {
 }
 
 .theme-toggle {
+  position: absolute;
+  top: 3.6rem;
+  right: max(1rem, calc((100vw - 760px) / 2));
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
@@ -201,19 +204,25 @@ h1 {
     flex-direction: column;
   }
 
+  .theme-toggle {
+    position: static;
+    justify-content: center;
+    margin-top: 1rem;
+  }
+
   .container {
-    height: 62vh;
+    height: 58vh;
   }
 
   .game {
-    width: min(88vw, 390px);
-    height: min(88vw, 390px);
+    width: min(88vw, 360px);
+    height: min(88vw, 360px);
     gap: 0.55rem;
   }
 
   .box {
-    width: calc((min(88vw, 390px) - 1.1rem) / 3);
-    height: calc((min(88vw, 390px) - 1.1rem) / 3);
+    width: calc((100% - 1.1rem) / 3);
+    height: calc((100% - 1.1rem) / 3);
     min-width: 0;
     min-height: 0;
   }
